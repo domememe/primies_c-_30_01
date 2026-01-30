@@ -1,0 +1,15 @@
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.AssemblyInfoInputs.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.AssemblyInfo.cs
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.csproj.CoreCompileInputs.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.sourcelink.json
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\bin\Debug\net10.0\es3_29_01.exe
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\bin\Debug\net10.0\es3_29_01.deps.json
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\bin\Debug\net10.0\es3_29_01.runtimeconfig.json
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\bin\Debug\net10.0\es3_29_01.dll
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\bin\Debug\net10.0\es3_29_01.pdb
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.dll
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\refint\es3_29_01.dll
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.pdb
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\es3_29_01.genruntimeconfig.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\es3_29_01\es3_29_01\obj\Debug\net10.0\ref\es3_29_01.dll

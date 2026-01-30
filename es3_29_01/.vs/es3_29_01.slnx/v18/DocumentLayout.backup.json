@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es3_29_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01094BAD-DA0F-BDDF-C669-924C63CF2397}|es3_29_01\\es3_29_01.csproj|c:\\users\\graus\\desktop\\scuola\\informatica\\teoria\\c#\\es3_29_01\\es3_29_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01094BAD-DA0F-BDDF-C669-924C63CF2397}|es3_29_01\\es3_29_01.csproj|solutionrelative:es3_29_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es3_29_01\\es3_29_01\\Program.cs",
+              "RelativeDocumentMoniker": "es3_29_01\\Program.cs",
+              "ToolTip": "C:\\Users\\graus\\Desktop\\Scuola\\Informatica\\Teoria\\C#\\es3_29_01\\es3_29_01\\Program.cs",
+              "RelativeToolTip": "es3_29_01\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwv08AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T19:32:52.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
